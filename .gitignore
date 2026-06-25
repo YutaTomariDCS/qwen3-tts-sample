@@ -1,4 +1,5 @@
 output/
+presets/
 *.wav
 *.mp3
 .venv/
