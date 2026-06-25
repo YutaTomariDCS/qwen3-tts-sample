@@ -1,0 +1,14 @@
+output/
+*.wav
+*.mp3
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.eggs/
+*.pt
+*.bin
+*.safetensors
+.cache/
